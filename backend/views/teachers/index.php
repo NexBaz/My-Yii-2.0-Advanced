@@ -34,9 +34,9 @@ $this->params['breadcrumbs'][] = $this->title;
             'first_name',
             'specialty',
             'experience',
-            //'birth_date',
+            'birth_date',
             //'email:email',
-            //'salary',
+            'salary',
             [
                 'class' => ActionColumn::className(),
                 'urlCreator' => function ($action, Teachers $model, $key, $index, $column) {
